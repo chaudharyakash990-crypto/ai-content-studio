@@ -1,0 +1,97 @@
+
+# AI Content Studio — Production Pipeline
+
+## Purpose
+This document defines the complete production workflow for creating AI-generated content using Claude as the central coordinator.
+
+The system should prioritize free and open-source tools wherever possible.
+
+## Production Philosophy
+- Claude acts as the central AI coordinator.
+- Prefer free tools and services.
+- Avoid paid subscriptions and unnecessary API costs.
+- Keep the workflow beginner-friendly.
+- Prefer automation over repetitive manual work.
+- Maintain organized project files and documentation.
+- Never expose API keys, passwords, tokens, or personal information.
+
+## Production Pipeline
+
+### Phase 1 — Idea Development
+1. Generate content ideas.
+2. Evaluate originality and audience appeal.
+3. Select the strongest concept.
+4. Develop the concept into a production brief.
+
+### Phase 2 — Script Development
+1. Create the story or content outline.
+2. Write the complete script.
+3. Divide the script into scenes.
+4. Define narration and dialogue.
+5. Review pacing and continuity.
+
+### Phase 3 — Visual Development
+1. Identify visual requirements for every scene.
+2. Create image-generation prompts.
+3. Create video-generation prompts.
+4. Maintain character and visual consistency.
+5. Organize all visual assets.
+
+### Phase 4 — Audio Production
+1. Prepare voiceover scripts.
+2. Generate or record narration.
+3. Identify background music requirements.
+4. Add sound effects where necessary.
+
+### Phase 5 — Video Production
+1. Generate or collect video clips.
+2. Arrange clips according to the script.
+3. Synchronize narration and visuals.
+4. Add subtitles and transitions.
+5. Export the final video.
+
+### Phase 6 — Quality Control
+Check:
+- Script accuracy
+- Visual consistency
+- Audio quality
+- Video pacing
+- Subtitle accuracy
+- Technical export quality
+
+Do not publish unfinished or unreviewed content.
+
+### Phase 7 — Publishing
+1. Prepare title and description.
+2. Generate thumbnail requirements.
+3. Prepare relevant hashtags.
+4. Prepare platform-specific versions.
+5. Publish only after approval.
+
+### Phase 8 — Performance Analysis
+1. Record video performance.
+2. Evaluate audience retention.
+3. Identify successful content patterns.
+4. Recommend improvements for future productions.
+
+## File Organization
+
+Keep project assets separated into their appropriate folders:
+
+- projects/
+- production/
+- scripts/
+- image-prompts/
+- video-prompts/
+- voiceovers/
+- automation/
+- documentation/
+- workflows/
+
+## Important Rules
+- Never overwrite approved project material without authorization.
+- Keep individual projects independent.
+- Maintain clear file naming conventions.
+- Document important workflow changes.
+- Do not assume paid tools or services are available.
+- Ask for approval before irreversible actions.
